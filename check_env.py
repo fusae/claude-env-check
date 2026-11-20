@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Claude Anti-Ban Environment & IP Purity Diagnostic CLI
+Claude Env Check — Environment & IP Purity Diagnostic CLI
 Zero-dependency Python 3 standard library tool for macOS / Windows / Linux.
 Checks exit IP/ASN risk, timezone/locale fingerprint mismatch, terminal proxy
 consistency, and TLS 1.3 readiness before using Claude Web or Claude Code.
@@ -218,7 +218,7 @@ def _parse_utc_offset_str(raw: str) -> Optional[int]:
 def fetch_ip_info(timeout: float = 6.0) -> Tuple[Optional[Dict[str, Any]], List[str]]:
     errors: List[str] = []
     headers = {
-        "User-Agent": f"claude-anti-ban/{VERSION} (+https://github.com/claude-anti-ban)",
+        "User-Agent": f"claude-env-check/{VERSION} (+https://github.com/fusae/claude-env-check)",
         "Accept": "application/json",
     }
     for source, url in IP_ENDPOINTS:
@@ -592,7 +592,7 @@ def render_report(report: Dict[str, Any], colors: Colors, selftest: bool = False
 
     print()
     print(colors.cyan(line))
-    title = f"  Claude Anti-Ban 环境纯净度与防封自检工具 v{VERSION}"
+    title = f"  Claude Env Check 环境纯净度与防封自检工具 v{VERSION}"
     if selftest:
         title += "  [SELFTEST 离线模拟]"
     print(colors.bold(title))

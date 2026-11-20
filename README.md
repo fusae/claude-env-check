@@ -1,4 +1,4 @@
-# 🛡️ Claude Anti-Ban — Claude 账号防封与环境纯净度自检工具
+# 🛡️ Claude Env Check — Claude 账号防封与环境纯净度自检工具
 
 > **Zero-dependency Python 3 diagnostic CLI to audit your IP purity, timezone/locale fingerprint, terminal proxy consistency, and TLS 1.3 readiness before using Claude Web or Claude Code.**
 >
@@ -9,15 +9,15 @@
 ## ⚡ 30 秒极速自检（零依赖）
 
 ```bash
-git clone https://github.com/your-org/claude-anti-ban.git
-cd claude-anti-ban
+git clone https://github.com/fusae/claude-env-check.git
+cd claude-env-check
 python3 check_env.py
 ```
 
 不想克隆仓库？直接下载单文件运行：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/your-org/claude-anti-ban/main/check_env.py -o check_env.py && python3 check_env.py
+curl -fsSL https://raw.githubusercontent.com/fusae/claude-env-check/main/check_env.py -o check_env.py && python3 check_env.py
 ```
 
 离线体验完整报告效果（自测模式）：
@@ -89,7 +89,7 @@ python check_env.py
 
 ## 🌍 English Quick Summary
 
-`claude-anti-ban` is a zero-dependency Python 3 CLI that audits 4 common triggers behind unexpected Claude / Anthropic account bans:
+`claude-env-check` is a zero-dependency Python 3 CLI that audits 4 common triggers behind unexpected Claude / Anthropic account bans:
 1. **Exit IP & ASN Purity**: Flags unsupported regions and shared datacenter/VPN ASNs.
 2. **Timezone & Locale Consistency**: Detects mismatches between your OS timezone/locale and your exit IP.
 3. **Terminal Proxy Consistency**: Catches missing `HTTPS_PROXY`/`HTTP_PROXY`/`ALL_PROXY` variables when running Claude Code CLI.
