@@ -1,5 +1,9 @@
 # 🛡️ Claude Env Check — Claude 账号防封与环境纯净度自检工具
 
+[![Online Scanner](https://img.shields.io/badge/Online_Scanner-envguard.dev-10b981?style=flat-square)](https://envguard.dev/?ref=github)
+
+> 🌐 **Browser & Stripe Risk Audit**: Need to check Datacenter ASN, WebRTC leaks, or US tax-free billing setup in your browser? Run a 3-second scan at **[envguard.dev](https://envguard.dev/?ref=github)**.
+
 > **Zero-dependency Python 3 diagnostic CLI to audit your IP purity, timezone/locale fingerprint, terminal proxy consistency, and TLS 1.3 readiness before using Claude Web or Claude Code.**
 >
 > 专为刚被封号、准备开通 Claude Pro / Max 或折腾 Claude Code 的开发者打造的 **30 秒极速防封自检脚本**：纯 Python 3 标准库编写，**无需 `pip install` 任何第三方依赖**，macOS / Windows / Linux 拿来即跑！
