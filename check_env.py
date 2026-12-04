@@ -649,7 +649,8 @@ def render_report(report: Dict[str, Any], colors: Colors, selftest: bool = False
         print(f"    • 独享静态住宅 ISP (Proxy-Seller): {colors.cyan(PROXY_SELLER_URL)}  折扣码: {colors.yellow(PROXY_SELLER_CODE)}")
         print(f"    • 指纹浏览器隔离 (AdsPower):       {colors.cyan(ADSPOWER_URL)}  推荐码: {colors.yellow(ADSPOWER_CODE)}")
 
-    print(f"\n  🌐 Browser & WebRTC / Stripe Risk Audit: {colors.cyan('https://envguard.dev/?ref=cli')}")
+    print(f"\n  🌐 浏览器 WebRTC / 住宅 IP / Stripe 风险在线自检: {colors.cyan('https://envguard.dev/zh/?ref=cli')}")
+    print(f"     English scanner: {colors.cyan('https://envguard.dev/?ref=cli')}")
     print()
 
 
